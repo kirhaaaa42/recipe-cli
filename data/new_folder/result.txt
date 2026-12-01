@@ -1,0 +1,4 @@
+chicken_sliced_5.0mm
+potato_sliced_5.0mm
+carrot_sliced_5.0mm
+onion_sliced_5.0mm
