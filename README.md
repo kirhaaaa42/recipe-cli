@@ -78,6 +78,11 @@ python main.py -i data/input.txt --mode stats
 ```bash
 python main.py -i data/input.json --verbose --thickness 5 --temperature 180
 ```
+Проверка версии программы:
+
+```bash
+python main.py --version
+```
 
 ## 6. Формат входного файла
 
