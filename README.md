@@ -84,6 +84,13 @@ python main.py -i data/input.json --verbose --thickness 5 --temperature 180
 python main.py --version
 ```
 
+Сохранение результата в отдельный файл:
+
+```bash
+python main.py -i data/input.txt -o data/my_output.txt
+```
+
+
 ## 6. Формат входного файла
 
 Пример файла `input.txt`:
