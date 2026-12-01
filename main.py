@@ -36,6 +36,12 @@ def parse_args():
     )
 
     parser.add_argument(
+        "--version",
+        action="version",
+        version="Recipe CLI 1.0.0"
+    )
+
+    parser.add_argument(
         "-i", "--input",
         required=True,
         help="Путь к входному файлу TXT или JSON."
